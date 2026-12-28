@@ -198,7 +198,8 @@ const LEVELS = [
     id: "nhap-mon", name: "Nhập môn", zh: "音", theme: "wine",
     desc: "Nền tảng phát âm trước khi bắt đầu",
     links: [
-      { label: "Âm vận học", tag: "Phát âm", url: "https://tiengtrungkh.github.io/amvanhoc/amvanhoc.html" }
+      { label: "Âm vận học", tag: "Phát âm", url: "https://tiengtrungkh.github.io/amvanhoc/amvanhoc.html" },
+      { label: "Ôn tập phát âm", tag: "Phát âm", url: "https://tiengtrungkh.github.io/luyennghenhaclai/OnTap_PhatAm_TiengTrungKH.html" }
     ]
   },
   {
@@ -206,7 +207,10 @@ const LEVELS = [
     desc: "Trình độ sơ cấp 1",
     links: [
       { label: "Ôn tập HSK1", tag: "Ôn tập", url: "https://tiengtrungkh.github.io/luyennghenhaclai/On_tap_HSK1.html" },
-      { label: "Luyện tập HSK1", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK1/main.html" }
+      { label: "Luyện tập HSK1", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK1/main.html" },
+      { label: "Ôn tập từ vựng & bài khoá HSK1", tag: "Từ vựng", url: "https://tiengtrungkh.github.io/luyennghenhaclai/OnTap_HSK1_TiengTrungKH.html" },
+      { label: "Trò chơi ôn tập HSK1 – Bài 1–15", tag: "Trò chơi", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH%20Chinese%20-%20Tro%20choi%20on%20tap%20HSK1%20Bai%201-15.html" },
+      { label: "Sơ đồ quan hệ nhân vật New HSK 1–4", tag: "Giáo trình", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK_3.0_So_do_quan_he_nhan_vat.html" }
     ]
   },
   {
@@ -214,21 +218,27 @@ const LEVELS = [
     desc: "Trình độ sơ cấp 2",
     links: [
       { label: "Ôn tập HSK2", tag: "Ôn tập", url: "https://tiengtrungkh.github.io/luyennghenhaclai/On_tap_HSK2.html" },
-      { label: "Luyện tập HSK2", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK5_shang/main.html" },
-      { label: "Đề kiểm tra HSK2", tag: "Đề kiểm tra", url: "https://tiengtrungkh.github.io/luyennghenhaclai/de-kiem-tra-hsk2-viet-dich.html" }
+      { label: "Luyện tập HSK2", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK2/main.html" },
+      { label: "Đề kiểm tra HSK2", tag: "Đề kiểm tra", url: "https://tiengtrungkh.github.io/luyennghenhaclai/de-kiem-tra-hsk2-viet-dich.html" },
+      { label: "Ôn tập từ vựng & bài khoá HSK2", tag: "Từ vựng", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK2_OnTap_KH.html" },
+      { label: "Trò chơi ôn tập HSK2 – Bài 1–15", tag: "Trò chơi", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH%20Chinese%20-%20Tro%20choi%20on%20tap%20HSK2%20Bai%201-15.html" }
     ]
   },
   {
     id: "hsk3", name: "HSK 3", zh: "三", theme: "",
     desc: "Trình độ trung cấp 1",
-    links: []
+    links: [
+      { label: "Ôn tập từ vựng & bài khoá HSK3", tag: "Từ vựng", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK3_OnTapTuVung.html" }
+    ]
   },
   {
     id: "hsk4", name: "HSK 4", zh: "四", theme: "",
     desc: "Trình độ trung cấp 2",
     links: [
       { label: "Luyện tập HSK4 – Thượng", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK4_Shang/main.html" },
-      { label: "45 Đề thi HSK4", tag: "Đề thi", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_nghe_nhac_lai_cham_diem.html" }
+      { label: "45 Đề thi HSK4", tag: "Đề thi", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_nghe_nhac_lai_cham_diem.html" },
+      { label: "Ôn tập HSK4 – Từ vựng, ngữ pháp, đọc, viết", tag: "Ôn tập", url: "https://tiengtrungkh.github.io/luyennghenhaclai/On_tap_HSK4_KH_Chinese.html" },
+      { label: "Luyện tập sắp xếp câu HSK4", tag: "Ngữ pháp", url: "https://tiengtrungkh.github.io/luyennghenhaclai/SXcauHSK4.html" }
     ]
   },
   {
@@ -237,7 +247,26 @@ const LEVELS = [
     links: [
       { label: "Luyện tập HSK5 – Thượng", tag: "Luyện tập", url: "https://tiengtrungkh.github.io/HSK5_shang/main.html" },
       { label: "Luyện tập sắp xếp câu HSK5", tag: "Ngữ pháp", url: "https://tiengtrungkh.github.io/HSK5-sapxepcau/HSK5_Sap_xep_cau.html" },
-      { label: "HSK5 Đọc viết Hexin", tag: "Đọc – Viết", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK5-Doc-Viet-Hexin.html" }
+      { label: "HSK5 Đọc viết Hexin", tag: "Đọc – Viết", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK5-Doc-Viet-Hexin.html" },
+      { label: "Ôn tập HSK5 – Từ vựng, thành ngữ, từ gần nghĩa", tag: "Ôn tập", url: "https://tiengtrungkh.github.io/luyennghenhaclai/On_tap_HSK5_tu_vung_thanh_ngu.html" },
+      { label: "Luyện đọc HSK5 3.0 – 30 đề", tag: "Đọc", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSK5_3.0_Doc_30_de.html" },
+      { label: "Luyện viết HSK5 – 30 đề", tag: "Viết", url: "https://tiengtrungkh.github.io/luyennghenhaclai/Luyen_Viet_HSK5_30_de.html" },
+      { label: "Luyện thi HSK5 / HSKK – Nghe, Đọc, Viết (cần mã lớp)", tag: "Luyện thi", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_HSKK_Nghe_Doc_Viet.html" },
+      { label: "Đề thi thử HSK5 – Đề số 1", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de1.html" },
+      { label: "Đề thi thử HSK5 – Đề số 2", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de2.html" },
+      { label: "Đề thi thử HSK5 – Đề số 3", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de3.html" },
+      { label: "Đề thi thử HSK5 – Đề số 4", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de4.html" },
+      { label: "Đề thi thử HSK5 – Đề số 5", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de5.html" },
+      { label: "Đề thi thử HSK5 – Đề số 6", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de6.html" },
+      { label: "Đề thi thử HSK5 – Đề số 7", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de7.html" },
+      { label: "Đề thi thử HSK5 – Đề số 8", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de8.html" },
+      { label: "Đề thi thử HSK5 – Đề số 9", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de9.html" },
+      { label: "Đề thi thử HSK5 – Đề số 10", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de10.html" },
+      { label: "Đề thi thử HSK5 – Đề số 11", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de11.html" },
+      { label: "Đề thi thử HSK5 – Đề số 12", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de12.html" },
+      { label: "Đề thi thử HSK5 – Đề số 13", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de13.html" },
+      { label: "Đề thi thử HSK5 – Đề số 14", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de14.html" },
+      { label: "Đề thi thử HSK5 – Đề số 15", tag: "Đề thi thử", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_HSK5_15_de_thi_thu_hoc_sinh/HSK5_de15.html" }
     ]
   },
   {
@@ -245,7 +274,11 @@ const LEVELS = [
     desc: "Khẩu ngữ – luyện nói",
     links: [
       { label: "Nghe nhắc lại HSKK", tag: "听后重复", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_nghe_nhac_lai_cham_diem.html" },
-      { label: "Đề thi HSKK Cao cấp – Luyện 朗读", tag: "Cao cấp", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_CaoCap_LangDu_TiengTrungKH.html" }
+      { label: "Đề thi HSKK Cao cấp – Luyện 朗读", tag: "Cao cấp", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_CaoCap_LangDu_TiengTrungKH.html" },
+      { label: "Nghe nhắc lại HSKK – HSK 3 – 40 đề", tag: "HSK 3", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK_nghe_nhac_lai_HSK3_40_de.html" },
+      { label: "50 câu luyện nghe nhắc lại HSKK", tag: "Trung cấp", url: "https://tiengtrungkh.github.io/luyennghenhaclai/luyennghe.html" },
+      { label: "HSKK 4 – Nghe và kể lại – 30 đề", tag: "听后复述", url: "https://tiengtrungkh.github.io/luyennghenhaclai/HSKK4_Nghe_va_ke_lai_30_de.html" },
+      { label: "Luyện nghe HSKK Cao cấp – Đề thi thật", tag: "Cao cấp", url: "https://tiengtrungkh.github.io/luyennghenhaclai/KH_Chinese_Luyen_nghe_HSKK_Cao_cap.html" }
     ]
   }
 ];
